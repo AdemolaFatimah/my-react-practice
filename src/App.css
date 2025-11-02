@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.btn-container {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+.btn-container h2 {
+  padding: 20px;
+}
+.btn-1 {
+  background-color: blueviolet;
+  color: white;
+  font-size: 15px;
+  border-radius: 0.5rem;
+  border: none;
+  width: 90px;
+  height: 40px;
+}
+.btn-2,
+.btn-3 {
+  background-color: rgb(66, 182, 37);
+  color: white;
+  font-size: 15px;
+  border-radius: 0.5rem;
+  border: none;
+  width: 90px;
+  height: 40px;
+  margin-left: 30px;
+}
+/* Navigation styling */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background-color: rgb(185, 162, 133);
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+.logo {
+  font-size: 30px;
+}
+.logo span {
+  color: green;
+}
+.nav-bar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  font-size: 25px;
+  font-weight: 500;
+}
+.nav-button {
+  background-color: rgb(66, 182, 37);
+  color: white;
+  font-size: 15px;
+  border-radius: 0.5rem;
+  border: none;
+  width: 90px;
+  height: 40px;
+}
+/* Count styling */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 80px;
+  font-family: "Inter", sans-serif;
+}
+.strawberry-btn {
+  background-color: blueviolet;
+  color: white;
+  font-size: 15px;
+  border-radius: 0.5rem;
+  border: none;
+  width: 90px;
+  height: 40px;
+}
+.strawberry-btn1 {
+  background-color: rgb(17, 90, 226);
+  color: white;
+  font-size: 15px;
+  border-radius: 0.5rem;
+  border: none;
+  width: 90px;
+  height: 40px;
+  margin-left: 30px;
+}
